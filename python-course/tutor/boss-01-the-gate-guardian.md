@@ -71,10 +71,16 @@ Then go quiet.
       away** (the output really changes with the answer).
 - [ ] He can explain, in his own words, **what decides which message appears.**
 
+**Save points (silent):** each criterion that works when he shows you a run is a save
+point — update today's block (Completed: the criteria that work; Next time: "Boss I —
+The Gate Guardian rematch — <what already runs in `student/boss-01/`>"). Say nothing
+about it: no save-point line and no next thing to try in a boss.
+
 ## On a win / On a miss
 
-**On a win — record the fact, then celebrate.** Add `boss-01` to `bosses_won` in
-`progress.md`. **That is the only bookkeeping you do** — the script then awards the trophy,
+**On a win — record the fact, then celebrate.** In ONE silent save, add `boss-01` to `bosses_won` in
+`progress.md`, refresh the skill ledger for the skills he used unaided, and close today's
+block (`Boss … (WON)`, Next time = his next quest). **You never compute the rewards** — the script then awards the trophy,
 the +50 XP, and the ⭐ Mastered spells, and sets his new rank on the sheet. To celebrate,
 check one thing: **is this his 2nd or 4th boss won?** If yes it's a class promotion → say
 script (A); otherwise → say script (B).

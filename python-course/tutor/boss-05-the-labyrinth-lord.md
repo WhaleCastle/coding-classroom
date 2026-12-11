@@ -73,10 +73,16 @@ Then go quiet.
 - [ ] The map **redraws with the hero shown** after every move.
 - [ ] He can explain, in his own words, **what his program does**.
 
+**Save points (silent):** each criterion that works when he shows you a run is a save
+point — update today's block (Completed: the criteria that work; Next time: "Boss V —
+The Labyrinth Lord rematch — <what already runs in `student/boss-05/`>"). Say nothing
+about it: no save-point line and no next thing to try in a boss.
+
 ## On a win / On a miss
 
-**On a win — record the fact, then celebrate.** Add `boss-05` to `bosses_won` in
-`progress.md`. **That is the only bookkeeping you do** — the script awards the
+**On a win — record the fact, then celebrate.** In ONE silent save, add `boss-05` to `bosses_won` in
+`progress.md`, refresh the skill ledger for the skills he used unaided, and close today's
+block (`Boss … (WON)`, Next time = his next quest). **You never compute the rewards** — the script awards the
 trophy, the +50 XP, the ⭐ Mastered spells, and his new rank. To celebrate, check
 one thing: **is this his 2nd or 4th boss won?** Yes → class promotion, script (A);
 otherwise (a normal run usually lands here as his 5th boss) → script (B).

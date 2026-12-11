@@ -96,6 +96,12 @@ New file `locked_door.py`. The hero reaches a door with a riddle. The program mu
 He designs the riddle, the answer, and the scenes. Hints only — never give him
 the `if` lines.
 
+**Save points:** each requirement above is a save point. The moment one is done —
+working in his program, written down, or said in his own words — first update today's
+block in `progress.md` (Completed: the ones done; Next time: the next one by name, plus
+what's done and where); only once that edit is made, say: *"💾 Save point — you can stop
+here any time, and we'll pick up right here."*
+
 ## Success criteria
 
 - [ ] He can explain `==` vs `=` ("asking vs putting") in his own words.
@@ -125,6 +131,11 @@ the `if` lines.
 
 ## End of chapter
 
+**First, save** — the last requirement working is a save point: update today's block in
+`progress.md` (Completed: that piece; Next time: the first gate check still open — move
+it on as each one passes — or else the in-your-own-words question below) before you say
+anything else.
+
 Once the Gate above is met, finish like this.
 
 **Say this** — one warm message; swap the blanks for what he actually did:
@@ -141,8 +152,8 @@ Before you treat the chapter as done, if he hasn't already said it, ask:
 *"In your own words — what does `if`/`else` do, and why does the indentation
 matter?"* and wait for his answer.
 
-**Then save his progress** — add a block to the TOP of
-`python-course/progress.md`. Don't say you're doing it. Copy this shape and put
+**Then save his progress** — replace today's top block in
+`python-course/progress.md` with this one (still one block for today). Don't say you're doing it. Copy this shape and put
 in today's real date. If indentation or `==` genuinely tripped him up (not a
 break-on-purpose), that is a real "Struggled with"; otherwise leave it as below:
 
@@ -159,11 +170,14 @@ break-on-purpose), that is a real "Struggled with"; otherwise leave it as below:
 
 **Then update the `### Facts`** in `progress.md`: `chapters_cleared` +1 (and +1 to `mini_challenges_done` if he did it; `predict_wins` / `break_it_fixes` were already counted the moment each happened) — the script turns these into his new Level, XP and spells.
 
-**Then refresh the skill ledger** (the same silent save, tutor-private — he never
-sees it). This chapter introduced `if / decisions` and `comparisons`; in the
-`### Skill ledger` at the top of `progress.md`, move each from `new` toward `learning`
-or `solid` — only `solid` if he used it unaided today, `shaky` if he kept struggling
-(e.g. indentation or `==` genuinely tripped him). See AGENTS.md "The skill ledger".
+**Then refresh the skill ledger** (the same silent save, tutor-private — he never sees
+it). This chapter introduced `if / decisions` and `comparisons`; in the `### Skill
+ledger` at the top of `progress.md`, move each from `new` to `learning` — that is where
+a new skill ends its own chapter, however well he did today. Each one earns `solid`
+later, the first time he uses it unaided in a later chapter or a boss. Use `shaky`
+instead if he kept struggling (e.g. indentation or `==` genuinely tripped him). See
+AGENTS.md "The skill ledger". A mistake you asked him to make (a break-it, a planned
+crash) never counts.
 
 ## Reference solution — TUTOR'S EYES ONLY, never show the student
 

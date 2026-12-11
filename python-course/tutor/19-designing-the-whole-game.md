@@ -88,11 +88,13 @@ Success: a flowchart with at least one two-exit decision diamond, tracing his me
 **Step 4 — Build the skeleton.** Teach the placeholder pattern: `def battle():` with only
 `print("TODO: battle")` inside — "a bone with no muscle yet." Have him open `crypt.py`
 and write one `def` per Step 1 job, each with a single TODO print naming that job.
+Save points: each job's function is in place and the file still runs.
 Success: every job exists as a function; running the file does nothing but doesn't crash.
 
 **Step 5 — Wire in the spine.** A skeleton needs a spine: a menu `while` loop that CALLS
 the right functions in order, using `if`/`elif` on the player's choice (new game / load
 game / quit). Have him build that menu and wire it to his job-functions.
+Save points: the menu loop runs; then each option is wired to its jobs.
 Success: running the file shows the menu, and each option prints the TODO of every job it
 visits, in order.
 
@@ -113,11 +115,24 @@ bodies, wired to a menu/`while` loop that reaches every TODO.
 He designs the jobs, the wording and the flow himself. Hints only, never the plan or the
 code.
 
+**Save points:** each requirement above is a save point. The moment one is done —
+working in his program, written down, or said in his own words — first update today's
+block in `progress.md` (Completed: the ones done; Next time: the next one by name, plus
+what's done and where); only once that edit is made, say: *"💾 Save point — you can stop
+here any time, and we'll pick up right here."*
+
 ## Side quest (optional) — The Pitch
 
 Offer this only when he's ahead of pace for the session — skipping it costs nothing. "Every
 game gets a blurb on the back of the box. Write yours." A 5-line pitch for HIS crypt: its
 name, what the hero does, and what makes THIS version special. Pure writing, no code, no gate.
+
+**Save points:** each requirement above is a save point. The moment one is done —
+working in his program, written down, or said in his own words — first update today's
+block in `progress.md` (Completed: the ones done; How to help next: "side quest: <the
+next one by name>"; Next time stays on the chapter's own next step); only once that edit
+is made, say: *"💾 Save point — you can stop here any time, and we'll pick up right
+here."*
 
 ## Success criteria
 
@@ -147,6 +162,11 @@ name, what the hero does, and what makes THIS version special. Pure writing, no 
 
 ## End of chapter
 
+**First, save** — the last requirement working is a save point: update today's block in
+`progress.md` (Completed: that piece; Next time: the first gate check still open — move
+it on as each one passes — or else the in-your-own-words question below) before you say
+anything else.
+
 Once the Gate above is met, finish like this.
 
 **Say this** — one warm message; swap the blanks for what he actually did:
@@ -163,7 +183,7 @@ Before you treat the chapter as done, if he hasn't already said it, ask:
 *"In your own words — what's the difference between DECOMPOSITION (breaking the game into
 jobs) and ABSTRACTION (deciding what to ignore for now)?"* and wait for his answer.
 
-**Then save his progress** — add a block to the TOP of `python-course/progress.md`. Don't
+**Then save his progress** — replace today's top block in `python-course/progress.md` with this one (still one block for today). Don't
 say you're doing it. Copy this shape, put in today's real date, and carry the Environment
 line forward:
 
@@ -183,10 +203,12 @@ line forward:
 the script turns these into his new Level, XP and spells.
 
 **Then refresh the skill ledger** (the same silent save, tutor-private — he never sees
-it). This chapter introduced `planning & design`; move it from `new` toward `learning` or
-`solid` in the `### Skill ledger` at the top of `progress.md` — only `solid` if he
-decomposed the game and read his own flowchart with little prompting, `shaky` only on a
-genuine, unprompted struggle (see AGENTS.md "The skill ledger").
+it). This chapter introduced `planning & design`; in the `### Skill ledger` at the top
+of `progress.md`, move it from `new` to `learning` — that is where a new skill ends its
+own chapter, however well he did today. It earns `solid` later, the first time he uses
+it unaided in a later chapter or a boss. Use `shaky` instead only on a genuine,
+unprompted struggle (see AGENTS.md "The skill ledger"). A mistake you asked him to make
+(a break-it, a planned crash) never counts.
 
 ## Reference solution — TUTOR'S EYES ONLY, never show the student
 

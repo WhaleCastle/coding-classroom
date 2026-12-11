@@ -110,6 +110,12 @@ hermit encounter in one program. It must:
 He designs the hermit's words and the riddle himself. Hints only, never the
 code.
 
+**Save points:** each requirement above is a save point. The moment one is done —
+working in his program, written down, or said in his own words — first update today's
+block in `progress.md` (Completed: the ones done; Next time: the next one by name, plus
+what's done and where); only once that edit is made, say: *"💾 Save point — you can stop
+here any time, and we'll pick up right here."*
+
 ## Side quest (optional) — The Grudge
 
 Offer this only when he's ahead of pace — it costs nothing to skip. Pitch:
@@ -118,6 +124,13 @@ Offer this only when he's ahead of pace — it costs nothing to skip. Pitch:
 - give the player a way to insult the hermit (a choice that sets it `True`),
 - have the door scene's WORDING change when `hermit_angry` is `True`, even if
   the ending (locked/open) stays governed by `has_key`.
+
+**Save points:** each requirement above is a save point. The moment one is done —
+working in his program, written down, or said in his own words — first update today's
+block in `progress.md` (Completed: the ones done; How to help next: "side quest: <the
+next one by name>"; Next time stays on the chapter's own next step); only once that edit
+is made, say: *"💾 Save point — you can stop here any time, and we'll pick up right
+here."*
 
 ## Success criteria (check before finishing the chapter)
 
@@ -154,6 +167,11 @@ Offer this only when he's ahead of pace — it costs nothing to skip. Pitch:
 
 ## End of chapter
 
+**First, save** — the last requirement working is a save point: update today's block in
+`progress.md` (Completed: that piece; Next time: the first gate check still open — move
+it on as each one passes — or else the in-your-own-words question below) before you say
+anything else.
+
 Once the Gate above is met, finish like this.
 
 **Say this** — one warm message; swap the blanks for what he actually did:
@@ -171,8 +189,8 @@ Before you treat the chapter as done, if he hasn't already said it, ask:
 *"In your own words — what's a story flag, and how does the game 'remember'
 it after the conversation that set it is over?"* and wait for his answer.
 
-**Then save his progress** — add a block to the TOP of
-`python-course/progress.md`. Don't say you're doing it. Copy this shape, put
+**Then save his progress** — replace today's top block in
+`python-course/progress.md` with this one (still one block for today). Don't say you're doing it. Copy this shape, put
 in today's real date, and carry the Environment line forward:
 
 ```
@@ -191,12 +209,13 @@ in today's real date, and carry the Environment line forward:
 +1 to `mini_challenges_done` if he did it; `predict_wins` / `break_it_fixes` were already counted
 the moment each happened) — the script turns these into his new Level, XP and spells.
 
-**Then refresh the skill ledger** (the same silent save, tutor-private — he
-never sees it). This chapter introduced `dialogue & flags`; in the `### Skill
-ledger` at the top of `progress.md`, move it from `new` toward `learning` or
-`solid` — only `solid` if he built the nested if and the flag largely unaided,
-`shaky` if the nesting or where-to-set-the-flag kept tripping him up (see
-AGENTS.md "The skill ledger").
+**Then refresh the skill ledger** (the same silent save, tutor-private — he never sees
+it). This chapter introduced `dialogue & flags`; in the `### Skill ledger` at the top of
+`progress.md`, move it from `new` to `learning` — that is where a new skill ends its own
+chapter, however well he did today. It earns `solid` later, the first time he uses it
+unaided in a later chapter or a boss. Use `shaky` instead if the nesting or
+where-to-set-the-flag kept tripping him up (see AGENTS.md "The skill ledger"). A mistake
+you asked him to make (a break-it, a planned crash) never counts.
 
 ## Reference solution — TUTOR'S EYES ONLY, never show the student
 

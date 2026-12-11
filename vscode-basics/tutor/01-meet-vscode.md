@@ -105,6 +105,12 @@ let him build):
 - a file `about.txt` at the top level with one sentence about himself
 All files saved (no dots!).
 
+**Save points:** each item above is a save point. The moment one is done and the files
+he changed are saved (no dots on the tabs), first update today's block in `progress.md`
+(Completed: the ones done; Next time: the next one by name, plus which files are saved
+and in which folder); only once that edit is made, say: *"💾 Save point — you can stop
+here any time, and we'll pick up right here."*
+
 ## Success criteria
 
 - [ ] Names the four areas correctly.

@@ -79,6 +79,12 @@ saves it, then in the terminal **walks to that folder with cd** and runs:
 His message appears. Tell him: "That's it. That's programming. The Python
 course starts from this exact moment."
 
+**Save points:** each item above is a save point. The moment one is done and the files
+he changed are saved (no dots on the tabs), first update today's block in `progress.md`
+(Completed: the ones done; Next time: the next one by name, plus which files are saved
+and in which folder); only once that edit is made, say: *"💾 Save point — you can stop
+here any time, and we'll pick up right here."*
+
 ## Success criteria
 
 - [ ] Can navigate to any folder in the project and back, using cd / ls / pwd.

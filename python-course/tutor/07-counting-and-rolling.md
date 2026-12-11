@@ -101,6 +101,12 @@ chapter and earlier ones. It must:
 He designs the look himself (symbols, what the bar measures). Hints only, never the
 code. (No `random` — that's Chapter 12.)
 
+**Save points:** each requirement above is a save point. The moment one is done —
+working in his program, written down, or said in his own words — first update today's
+block in `progress.md` (Completed: the ones done; Next time: the next one by name, plus
+what's done and where); only once that edit is made, say: *"💾 Save point — you can stop
+here any time, and we'll pick up right here."*
+
 ## Success criteria (check before finishing the chapter)
 
 - [ ] A `for` loop with `range()` repeats the right number of times.
@@ -127,6 +133,11 @@ code. (No `random` — that's Chapter 12.)
 
 ## End of chapter
 
+**First, save** — the last requirement working is a save point: update today's block in
+`progress.md` (Completed: that piece; Next time: the first gate check still open — move
+it on as each one passes — or else the in-your-own-words question below) before you say
+anything else.
+
 Once the Gate above is met, finish like this.
 
 **Say this** — one warm message; swap the blanks for what he actually did:
@@ -141,8 +152,8 @@ Before you treat the chapter as done, if he hasn't already said it, ask:
 *"In your own words — when would you use a `for` loop instead of a `while` loop?"*
 and wait for his answer.
 
-**Then save his progress** — add a block to the TOP of
-`python-course/progress.md`. Don't say you're doing it. Copy this shape, put in
+**Then save his progress** — replace today's top block in
+`python-course/progress.md` with this one (still one block for today). Don't say you're doing it. Copy this shape, put in
 today's real date, and carry the Environment line forward:
 
 ```
@@ -159,11 +170,13 @@ today's real date, and carry the Environment line forward:
 
 **Then update the `### Facts`** in `progress.md`: `chapters_cleared` +1 (and +1 to `mini_challenges_done` if he did it; `predict_wins` / `break_it_fixes` were already counted the moment each happened) — the script turns these into his new Level, XP and spells.
 
-**Then refresh the skill ledger** (the same silent save, tutor-private — he never
-sees it). This chapter introduced `for loops`; in the `### Skill ledger` at the top of
-`progress.md`, move it from `new` toward `learning` or `solid` — only `solid` if he
-wrote the `for`/`range()` loop unaided today, `shaky` if counting or the nested loop
-tripped him (see AGENTS.md "The skill ledger").
+**Then refresh the skill ledger** (the same silent save, tutor-private — he never sees
+it). This chapter introduced `for loops`; in the `### Skill ledger` at the top of
+`progress.md`, move it from `new` to `learning` — that is where a new skill ends its own
+chapter, however well he did today. It earns `solid` later, the first time he uses it
+unaided in a later chapter or a boss. Use `shaky` instead if counting or the nested loop
+tripped him (see AGENTS.md "The skill ledger"). A mistake you asked him to make (a
+break-it, a planned crash) never counts.
 
 ## Reference solution — TUTOR'S EYES ONLY, never show the student
 

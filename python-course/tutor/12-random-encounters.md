@@ -115,6 +115,12 @@ using only this chapter and earlier ones. It must:
 
 He designs the roster and flavour himself. Hints only, never the code.
 
+**Save points:** each requirement above is a save point. The moment one is done —
+working in his program, written down, or said in his own words — first update today's
+block in `progress.md` (Completed: the ones done; Next time: the next one by name, plus
+what's done and where); only once that edit is made, say: *"💾 Save point — you can stop
+here any time, and we'll pick up right here."*
+
 ## Side quest (optional) — The Critical Hit
 
 Offer this only when he's ahead of pace — it costs nothing to skip. Pitch it in
@@ -122,6 +128,13 @@ tutor voice: *"Fancy a lucky strike? Give your hero a chance at a critical hit."
 - Roll a separate `random.randint(1, 20)` alongside the normal damage roll.
 - If it lands on `20`, DOUBLE the damage from `roll_damage()` and print a
   special "CRITICAL HIT!" message before applying it.
+
+**Save points:** each requirement above is a save point. The moment one is done —
+working in his program, written down, or said in his own words — first update today's
+block in `progress.md` (Completed: the ones done; How to help next: "side quest: <the
+next one by name>"; Next time stays on the chapter's own next step); only once that edit
+is made, say: *"💾 Save point — you can stop here any time, and we'll pick up right
+here."*
 
 ## Success criteria (check before finishing the chapter)
 
@@ -152,6 +165,11 @@ tutor voice: *"Fancy a lucky strike? Give your hero a chance at a critical hit."
 
 ## End of chapter
 
+**First, save** — the last requirement working is a save point: update today's block in
+`progress.md` (Completed: that piece; Next time: the first gate check still open — move
+it on as each one passes — or else the in-your-own-words question below) before you say
+anything else.
+
 Once the Gate above is met, finish like this.
 
 **Say this** — one warm message; swap the blanks for what he actually did:
@@ -169,8 +187,8 @@ Before you treat the chapter as done, if he hasn't already said it, ask:
 *"In your own words — what does `random.randint(a, b)` promise about the
 numbers it can give you?"* and wait for his answer.
 
-**Then save his progress** — add a block to the TOP of
-`python-course/progress.md`. Don't say you're doing it. Copy this shape, put in
+**Then save his progress** — replace today's top block in
+`python-course/progress.md` with this one (still one block for today). Don't say you're doing it. Copy this shape, put in
 today's real date, and carry the Environment line forward:
 
 ```
@@ -187,11 +205,13 @@ today's real date, and carry the Environment line forward:
 
 **Then update the `### Facts`** in `progress.md`: `chapters_cleared` +1 (and +1 to `mini_challenges_done` if he did it; `predict_wins` / `break_it_fixes` were already counted the moment each happened) — the script turns these into his new Level, XP and spells.
 
-**Then refresh the skill ledger** (tutor-private — he never sees it). This
-chapter introduced `random`; move it from `new` toward `learning` or `solid` —
-only `solid` if he wrote a working `randint`/`choice` call unaided today,
-`shaky` if the swapped-bounds error or the missing `import` kept tripping him
-(see AGENTS.md "The skill ledger").
+**Then refresh the skill ledger** (tutor-private — he never sees it). This chapter
+introduced `random`; in the `### Skill ledger` at the top of `progress.md`, move it from
+`new` to `learning` — that is where a new skill ends its own chapter, however well he
+did today. It earns `solid` later, the first time he uses it unaided in a later chapter
+or a boss. Use `shaky` instead if the swapped-bounds error or the missing `import` kept
+tripping him (see AGENTS.md "The skill ledger"). A mistake you asked him to make (a
+break-it, a planned crash) never counts.
 
 ## Reference solution — TUTOR'S EYES ONLY, never show the student
 

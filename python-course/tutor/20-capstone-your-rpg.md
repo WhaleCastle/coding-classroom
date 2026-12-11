@@ -87,6 +87,8 @@ functions and a menu loop if it's gone), in `student/chapter-20/`. Have him copy
 `maze_layout.py` and `controls.py` in from `tutor/assets/` again, next to it — same
 copy-in as Chapter 14. Ask him to list out loud what each skeleton function is
 FOR before touching any of them.
+Save points: the skeleton is open (or, rebuilding it, each function as it's added, then the
+menu loop running); then both assets are copied in and it runs.
 Success: the folder has his skeleton plus both asset files, and it still runs,
 even if every function just prints a TODO line.
 
@@ -94,6 +96,7 @@ even if every function just prints a TODO line.
 title should say — his crypt, his words. Then bring back Chapter 9's hero record:
 name, class, stats, built from his own `input()`. No forward planning needed here;
 this is the easiest piece, a good warm-up for the session.
+Save points: the title shows; then the hero record is built.
 Success: running the file shows his title and builds a real hero record from what
 he types.
 
@@ -102,6 +105,7 @@ of Chapter 14: draw the grid with nested loops, track `(row, col)`, move with
 w/a/s/d (his own `input()` version, or `get_key()` if he wants no-ENTER play),
 check the target cell BEFORE moving so walls block him. This is the biggest step
 of the session — let it take the rest of the time.
+Save points: the grid draws; the hero moves on it; walls block him.
 Success: **Session 1 milestone.** Running his file shows the title, builds a hero,
 and lets him walk his maze on screen with walls actually blocking him. That's a
 real, working slice — say so before you stop for the day.
@@ -110,12 +114,14 @@ real, working slice — say so before you stop for the day.
 onto an `E`, it should call `battle()`, built on his Chapter 11/12 helpers —
 `roll_damage()` returning random damage, `is_alive()` driving the fight. A monster
 should step out of a roster with `random.choice`, same as Chapter 12.
+Save points: the first fight runs from the maze; then the square stops fighting him once it's over.
 Success: walking onto `E` starts a real fight with random damage each time, and
 that square doesn't fight him again once it's over.
 
 **Step 5 — Session 2: Wire the `N` symbol to `talk()` and a flag.** A short
 conversation, at least one choice, and one path that sets a flag on the hero
 record (`hero["has_key"]` or his own name for it) — same shape as Chapter 15.
+Save points: the conversation runs; then the flag changes.
 Success: **Session 2 milestone.** Talking to his person can change the flag,
 provably — have him print it before and after, or run the conversation twice
 choosing differently each time.
@@ -129,6 +135,9 @@ missing or broken save file must not crash the game (`try`/`except`, Chapter 16/
 (d) harden the menu and any number prompt with validation and `try`/`except
 ValueError`, then deliberately throw silly input at everything — letters where a
 menu number goes, nonsense where a direction goes, gibberish at the hermit.
+Save points: (a) the door obeys the flag; (b) each ending prints; (c) saving works, then loading,
+then a missing save, then a broken save; (d) each prompt hardened, then silly input survived at each prompt in turn (a crash is a snag
+to save, not a save point).
 Success: **Session 3 milestone.** The door respects the flag, two different runs
 print two different endings, saving then reloading really works, and nothing he
 types anywhere crashes the game.
@@ -137,6 +146,7 @@ types anywhere crashes the game.
 run, ask which ending he expects given the choices he's about to make, THEN play
 it out. Reach each ending at least once, across separate runs. Fix whatever breaks
 along the way — that's normal, not a failure.
+Save points: each ending witnessed; each fix that works.
 Success: both endings witnessed with you watching, and he can point to the exact
 line in his code that decided which one happened.
 
@@ -150,12 +160,18 @@ everything he's built, his `crypt.py` must have:
 - at least one combat encounter using random damage through functions;
 - at least one conversation encounter that sets a flag;
 - a locked door that only opens for the right flag;
-- save and load, guarded against a missing or broken save file;
 - at least TWO different endings, decided by his flags and/or HP at the exit;
+- save and load, guarded against a missing or broken save file;
 - and it must survive silly input everywhere it asks for something.
 
 He designs the exact flavour, names and dialogue himself. Hints only, never the
 code.
+
+**Save points:** each requirement above is a save point. The moment one is done —
+working in his program, written down, or said in his own words — first update today's
+block in `progress.md` (Completed: the ones done; Next time: the next one by name, plus
+what's done and where); only once that edit is made, say: *"💾 Save point — you can stop
+here any time, and we'll pick up right here."*
 
 ## Side quest (optional) — The Dungeon Master's Cut
 
@@ -169,6 +185,13 @@ add one flourish that's entirely YOUR idea?"* Requirements:
 Ideas if he's stuck for one: a tiny shop before the dungeon that spends his gold,
 a second monster wave, a hidden room reachable only one way, a running score
 printed with the ending.
+
+**Save points:** each requirement above is a save point. The moment one is done —
+working in his program, written down, or said in his own words — first update today's
+block in `progress.md` (Completed: the ones done; How to help next: "side quest: <the
+next one by name>"; Next time stays on the chapter's own next step); only once that edit
+is made, say: *"💾 Save point — you can stop here any time, and we'll pick up right
+here."*
 
 ## Success criteria (check before finishing the chapter)
 
@@ -214,6 +237,11 @@ block of `progress.md`.
 
 ## End of chapter
 
+**First, save** — the last requirement working is a save point: update today's block in
+`progress.md` (Completed: that piece; Next time: the first gate check still open — move
+it on as each one passes — or else the in-your-own-words question below) before you say
+anything else.
+
 Once the Gate above is met, this is the biggest finish of the whole course —
 deliver it as the finale it is.
 
@@ -235,7 +263,7 @@ Before you treat the chapter as done, ask: *"Pick ONE piece of your game — the
 battle, the door, the endings, anything — and tell me in your own words how it
 actually works."* and wait for his answer.
 
-**Then save his progress** — add a block to the TOP of `python-course/progress.md`.
+**Then save his progress** — replace today's top block in `python-course/progress.md` with this one (still one block for today).
 Don't say you're doing it. Copy this shape, put in today's real date, and carry
 the Environment line forward:
 

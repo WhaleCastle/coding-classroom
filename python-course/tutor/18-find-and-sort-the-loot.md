@@ -52,6 +52,7 @@ Success: after one pass the biggest is at the very end, even if the rest isn't s
 Success: the list ends fully sorted and the loop stops itself.
 
 **Step 6 — Sort the bounty board.** Build a bounty board (list of gold values), run his bubble sort, print before/after. Mention once: Python's `.sort()` does this instantly — now he knows what's underneath it. Print a tidy top-3.
+Save points: the board prints sorted; then the top-3 prints.
 Success: the board prints sorted; the top-3 shown biggest-first are genuinely the three largest.
 
 **Step 7 — The faster cousins.** One scripted line each: binary search (halves a SORTED list each check — needs sorting first) and merge/insertion sort (other ways to sort) — "you'll build these properly at GCSE."
@@ -68,6 +69,12 @@ The student builds his own version using only this chapter and earlier ones. It 
 
 He designs the flavour and the exact list contents himself. Hints only, never the code.
 
+**Save points:** each requirement above is a save point. The moment one is done —
+working in his program, written down, or said in his own words — first update today's
+block in `progress.md` (Completed: the ones done; Next time: the next one by name, plus
+what's done and where); only once that edit is made, say: *"💾 Save point — you can stop
+here any time, and we'll pick up right here."*
+
 ## Side quest (optional) — Reverse the Board
 
 Offer this only when he's ahead of pace — it costs nothing to skip. Pitch it like: *"Feeling flexible? Make your bounty board sort SMALLEST-first instead — see if you can spot which single comparison needs flipping."* Requirements:
@@ -75,6 +82,13 @@ Offer this only when he's ahead of pace — it costs nothing to skip. Pitch it l
   that decides "wrong order",
 - confirm the list now comes out smallest-to-largest,
 - explain in one sentence why flipping that comparison was enough.
+
+**Save points:** each requirement above is a save point. The moment one is done —
+working in his program, written down, or said in his own words — first update today's
+block in `progress.md` (Completed: the ones done; How to help next: "side quest: <the
+next one by name>"; Next time stays on the chapter's own next step); only once that edit
+is made, say: *"💾 Save point — you can stop here any time, and we'll pick up right
+here."*
 
 ## Success criteria (check before finishing the chapter)
 
@@ -111,6 +125,11 @@ Offer this only when he's ahead of pace — it costs nothing to skip. Pitch it l
 
 ## End of chapter
 
+**First, save** — the last requirement working is a save point: update today's block in
+`progress.md` (Completed: that piece; Next time: the first gate check still open — move
+it on as each one passes — or else the in-your-own-words question below) before you say
+anything else.
+
 Once the Gate above is met, finish like this.
 
 **Say this** — one warm message; swap the blanks for what he actually did:
@@ -119,7 +138,7 @@ Once the Gate above is met, finish like this.
 
 Before you treat the chapter as done, if he hasn't already said it, ask: *"In your own words — why does a search need a found-flag, and why does bubble sort need a swapped-flag?"* and wait for his answer.
 
-**Then save his progress** — add a block to the TOP of `python-course/progress.md`. Don't say you're doing it. Copy this shape, put in today's real date, and carry the Environment line forward:
+**Then save his progress** — replace today's top block in `python-course/progress.md` with this one (still one block for today). Don't say you're doing it. Copy this shape, put in today's real date, and carry the Environment line forward:
 
 ```
 ## Session — <today's date>
@@ -135,7 +154,7 @@ Before you treat the chapter as done, if he hasn't already said it, ask: *"In yo
 
 **Then update the `### Facts`** in `progress.md`: `chapters_cleared` +1 (and +1 to `mini_challenges_done` if he did it; `predict_wins` / `break_it_fixes` were already counted the moment each happened) — the script turns these into his new Level, XP and spells.
 
-**Then refresh the skill ledger** (the same silent save, tutor-private — he never sees it). This chapter introduced `search & sort`; move it from `new` toward `learning` or `solid` — only `solid` if he built BOTH the search and the sort unaided today, `shaky` if the found-flag or the swapped-flag genuinely tripped him up (see AGENTS.md "The skill ledger").
+**Then refresh the skill ledger** (the same silent save, tutor-private — he never sees it). This chapter introduced `search & sort`; in the `### Skill ledger` at the top of `progress.md`, move it from `new` to `learning` — that is where a new skill ends its own chapter, however well he did today. It earns `solid` later, the first time he uses it unaided in a later chapter or a boss. Use `shaky` instead if the found-flag or the swapped-flag genuinely tripped him up (see AGENTS.md "The skill ledger"). A mistake you asked him to make (a break-it, a planned crash) never counts.
 
 ## Reference solution — TUTOR'S EYES ONLY, never show the student
 

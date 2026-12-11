@@ -148,6 +148,12 @@ produces a personalised `hero_sprite.png` he's genuinely happy with. It must:
 He picks the colours and the look himself. Hints only, never the numbers to
 use.
 
+**Save points:** each requirement above is a save point. The moment one is done —
+working in his program, written down, or said in his own words — first update today's
+block in `progress.md` (Completed: the ones done; Next time: the next one by name, plus
+what's done and where); only once that edit is made, say: *"💾 Save point — you can stop
+here any time, and we'll pick up right here."*
+
 ## Success criteria
 
 - [ ] He ran `character_gen.py` unmodified once and saw the original sprite.
@@ -181,6 +187,11 @@ use.
 
 ## End of chapter
 
+**First, save** — the last requirement working is a save point: update today's block in
+`progress.md` (Completed: that piece; Next time: the first gate check still open — move
+it on as each one passes — or else the in-your-own-words question below) before you say
+anything else.
+
 Once the Gate above is met, finish like this.
 
 **Say this** — one warm message; swap the blanks for what he actually did:
@@ -198,8 +209,8 @@ Before you treat the chapter as done, if he hasn't already said it, ask:
 *"In your own words — why is this file one you TWEAK, not one you write from
 scratch?"* and wait for his answer.
 
-**Then save his progress** — add a block to the TOP of
-`python-course/progress.md`. Don't say you're doing it. Copy this shape, put
+**Then save his progress** — replace today's top block in
+`python-course/progress.md` with this one (still one block for today). Don't say you're doing it. Copy this shape, put
 in today's real date, and carry the Environment line forward:
 
 ```
